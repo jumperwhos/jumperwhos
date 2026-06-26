@@ -1,3 +1,3 @@
-<img width="487" height="384" alt="36b0s6" src="https://github.com/user-attachments/assets/543cebf8-b43d-41ae-b0f4-186aea66308c" />
+<img width="498" height="412" alt="IMG_7289" src="https://github.com/user-attachments/assets/f519050b-468c-4e94-a26f-18e05443816c" />
 
-arr cr @wiskittt
+　　　　　　art cr @wiskittt
